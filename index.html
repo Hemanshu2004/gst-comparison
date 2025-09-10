@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New GST Rates</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        text-align: center;
+        background-color: #f0f0f5;
+        padding: 20px 20px 50px 20px;
+    }
+
+    /* Logos row */
+    .image-row {
+        display: flex;
+        justify-content: center;
+        gap: 30px; 
+        flex-wrap: wrap; 
+        align-items: center; 
+        margin-bottom: 40px;
+    }
+
+    /* Logic logo (default size) */
+    .logic-logo {
+        width: 200px;
+        height: 200px;  /* fixed height */
+        border-radius: 15px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+        object-fit: contain; /* keep aspect ratio */
+    }
+
+    /* Tally logo (10px bigger) */
+    .tally-logo {
+        width: 210px;  /* 10px wider */
+        height: 210px; /* 10px taller */
+        border-radius: 15px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+        object-fit: contain;
+    }
+
+    .logic-logo:hover, .tally-logo:hover {
+        transform: scale(1.05);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.35);
+    }
+
+    /* Heading styled like caption */
+    h1 {
+        font-size: 2em;
+        font-weight: bold;
+         
+        text-align: center;
+        margin-top: 0;
+        margin-bottom: 30px;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .gst-caption {
+        font-size: 2.5em;   /* bigger than before */
+        font-weight: bold;
+        color: #f7931e;
+        margin-bottom: 35px;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.25);
+    }
+
+    .click-caption {
+        font-size: 1.5em;
+        font-weight: bold;
+        background-color: #ffeb3b; 
+        color: #333;                
+        padding: 12px 25px;         
+        border-radius: 8px;         
+        display: inline-block;      
+        cursor: pointer;            
+        text-decoration: none;      
+        transition: background-color 0.3s, transform 0.3s; 
+    }
+
+    .click-caption:hover {
+        background-color: #fdd835; 
+        transform: scale(1.05);    
+    }
+
+    /* Responsive styles */
+    @media (max-width: 768px) {
+        .logic-logo {
+            width: 150px;
+            height: 150px;
+        }
+        .tally-logo {
+            width: 160px;
+            height: 160px;
+        }
+        h1, .gst-caption {
+            font-size: 1.5em;
+        }
+        .click-caption {
+            font-size: 1.2em;
+            padding: 10px 20px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .logic-logo {
+            width: 120px;
+            height: 120px;
+        }
+        .tally-logo {
+            width: 130px;
+            height: 130px;
+        }
+        h1, .gst-caption {
+            font-size: 1.2em;
+        }
+        .click-caption {
+            font-size: 1em;
+            padding: 8px 15px;
+        }
+        .image-row {
+            flex-wrap: nowrap;
+            gap: 15px;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <!-- Logos on top -->
+    <div class="image-row">
+        <img src="logic.jpg" alt="Logic Logo" class="logic-logo">
+        <img src="tally.jpg" alt="Tally Logo" class="tally-logo">
+    </div>
+
+    <!-- Heading -->
+    <h1>Instantly compare old and new GST rates as per 56th GST council meeting...</h1>
+
+    <div class="gst-caption">Compare Old vs New GST Rates</div>
+
+    <a href="https://tallysolutions.com/business-tools-templates/gst-new-vs-old-rates/" target="_blank" class="click-caption">
+        Click Here To Check
+    </a>
+
+</body>
+</html>
